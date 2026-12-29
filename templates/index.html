@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#073b2d">
+  <title>هدیه کریسمس تو 🎄</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#">✦ Christmas Wishes</a>
+    <span>یک سورپرایز کوچک، با کلی عشق</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span>✧</span> MERRY CHRISTMAS <span>✧</span></div>
+      <div class="glow"></div>
+      <div class="tree" aria-hidden="true">
+        <span class="star">★</span>
+        <span class="tree-emoji">🎄</span>
+        <span class="tree-lights">✦　·　✧　·　✦</span>
+      </div>
+      <h1>کریسمست مبارک، <em>عزیزترینم</em></h1>
+      <p class="intro">برای تو که حتی روزهای معمولی رو هم قشنگ‌تر می‌کنی…<br>یه هدیه کوچولو آماده کردم.</p>
+
+      <button class="gift-button" id="giftButton" type="button" aria-label="باز کردن هدیه">
+        <span class="gift-bow">🎀</span>
+        <span class="gift-lid"></span>
+        <span class="gift-box"><i></i></span>
+      </button>
+      <p class="hint" id="hint">روی جعبه هدیه بزن تا سورپرایزت باز بشه</p>
+      <button class="open-link" id="openLetter" type="button">باز کردن نامه‌ی من <span>♥</span></button>
+    </section>
+
+    <section class="letter-wrap" id="letter" aria-hidden="true">
+      <article class="letter">
+        <div class="letter-top">❄　✦　❄</div>
+        <div class="envelope-mark">💌</div>
+        <p class="small-title">A LETTER JUST FOR YOU</p>
+        <h2>چند خط از ته قلبم</h2>
+        <div class="rule"></div>
+        <div class="letter-body">
+          <p>عزیزترینم،</p>
+          <p>کریسمس بهونه‌ی قشنگیه تا بهت بگم بودنت چقدر برام ارزشمنده. بعضی آدم‌ها مثل چراغ‌های کوچیک وسط زمستونن؛ بی‌سروصدا میان و دنیا رو روشن‌تر می‌کنن. تو برای من یکی از همون آدم‌هایی.</p>
+          <p>امیدوارم روزهات پر از آرامش، لبخندهای واقعی و اتفاق‌های دوست‌داشتنی باشه. آرزو می‌کنم هر چیزی که دلت می‌خواد، در بهترین زمان ممکن به زندگیت راه پیدا کنه.</p>
+          <p>این هدیه شاید ساده باشه، اما با فکر کردن به تو آماده شده. امیدوارم وقتی می‌بینیش، بدونی که یک نفر از صمیم قلب براش مهمی.</p>
+          <p class="sign">کریسمست مبارک ❤️<br>با کلی مهر، برای تو</p>
+        </div>
+        <div class="letter-bottom">با عشق، همیشه ✧</div>
+      </article>
+    </section>
+
+    <section class="wish">
+      <div class="wish-icon">❄</div>
+      <h2>امیدوارم زمستونت پر از نور باشه</h2>
+      <p>و سال تازه، برات پر از امید و لحظه‌های قشنگ بیاره.</p>
+      <div class="ornaments">✦　🎄　✧　❤️　✧　🎄　✦</div>
+    </section>
+  </main>
+
+  <footer>ساخته شده با عشق، فقط برای تو <span>♥</span></footer>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
